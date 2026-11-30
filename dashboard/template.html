@@ -123,10 +123,6 @@
       <button class="tab rk-only" role="tab" data-tab="ranking">Leaderboard</button>
       <button class="tab rk-only" role="tab" data-tab="distractors">Why not top 1</button>
     </nav>
-    <div class="bench-actions">
-      <button class="btn btn-icon cls-only" id="csvBtn" type="button" title="Every benchmark variant with the expert classification and each model's call"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg>Variants CSV</button>
-      <button class="btn btn-icon rk-only" id="rkCsvBtn" type="button" title="Download 311 ranking benchmark cases with causal gene and model ranks"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg>Cases CSV</button>
-    </div>
   </div>
 </div>
 
@@ -332,8 +328,6 @@ window.BENCHMARK_DATA = __BENCHMARK_DATA__;
   // ---------- wiring ----------
   document.querySelectorAll(".tab").forEach((b) => (b.onclick = () => setTab(b.dataset.tab)));
   document.querySelectorAll(".section-tab").forEach((b) => (b.onclick = () => setTab(b.dataset.section === "classification" ? state.clsTab || "leaderboard" : b.dataset.section === "ranking" ? state.rkTab || "ranking" : b.dataset.section)));
-  $("csvBtn").onclick = downloadVariantsCsv;
-  if ($("rkCsvBtn")) $("rkCsvBtn").onclick = downloadCasesCsv;
   window.addEventListener("hashchange", () => { applyHash(); pruneShown(); setTab(state.tab); });
   let resizeT;
   window.addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => { if (RENDER[state.tab]) RENDER[state.tab](); }, 150); });

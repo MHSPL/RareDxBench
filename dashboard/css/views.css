@@ -34,8 +34,7 @@
 /* Leaderboard landing */
 
 /* Overall keeps only the model picker in the view bar */
-body[data-section="overall"] .tabs,
-body[data-section="overall"] .bench-actions { display: none; }
+body[data-section="overall"] .tabs { display: none; }
 
 /* Section chrome visibility */
 body[data-section="ranking"] .cls-only,
@@ -84,9 +83,7 @@ tr.lb-divider td { text-transform: none; letter-spacing: 0; font-size: 13px; fon
   .tabs { display: flex; order: 1; }
   .view-tools { order: 2; }
   .vt { flex-wrap: wrap; }
-  .bench-actions { order: 3; }
   .tab { flex: 1 0 auto; padding-left: 10px; padding-right: 10px; font-size: 13.5px; }
-  .bench-actions .btn { flex: 1 1 auto; justify-content: center; }
 }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; }
 

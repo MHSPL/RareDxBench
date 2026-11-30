@@ -19,7 +19,7 @@ generated.
 | `css/views.css` | Footer, Overall and Ranking sections, model pickers, leaderboard, criteria grid, phone layout, figure export |
 | `js/core.js` | Constants, helpers, tooltip, footer, model naming and selection |
 | `js/leaderboard.js` | Leaderboard table, Overall snapshot, accuracy against safety scatter |
-| `js/views.js` | Categories, confusion matrices, ACMG criteria, agreement heatmap, variants CSV, tabs and URL |
+| `js/views.js` | Categories, confusion matrices, ACMG criteria, agreement heatmap, tabs and URL |
 | `js/figure-svg.js` | Redraws a figure card as editable SVG |
 | `js/figure-files.js` | TIFF encoding, downloads, and the export menu |
 
@@ -61,11 +61,6 @@ Variant Classification has four tabs:
 - **Error analysis**: an overview of how each model called the variants the experts classed as pathogenic or benign (agrees, uncertain, contradicts), and, under Matrices, a confusion matrix per model with precision and recall by class.
 - **ACMG criteria**: share of variants citing each criterion, pathogenic
   evidence above benign evidence.
-
-**Download variants (CSV)** in the header exports every benchmark variant
-(gene, HGVS, variant key, disease, category, expert panel, expert
-classification, criteria and points) with one column per model holding its
-call.
 
 ## Adding a model
 

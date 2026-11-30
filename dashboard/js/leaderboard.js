@@ -91,7 +91,7 @@
     const rowFor = (m) => {
       const rk = isFull(m) ? ranked.indexOf(m) + 1 : null;
       const tip = tipAttr(`${fullName(m)}\n${[providerOf(m), m.type].filter(Boolean).join(" \u00b7 ")}${isComplete(m) ? "" : `\nScored on ${int(m.evaluated_count)} of ${int(m.total_cohort)}${isFull(m) ? "" : "; not ranked"}`}${links ? "\nSelect to open its analysis" : ""}`);
-      const inner = `<span class="ovt-label">${swatch(m)}${esc(nameIn(m, cols))}${isFull(m) ? "" : "*"}</span><span class="lbt-meta">${esc(providerOf(m))} \u00b7 ${esc(methodShort(m.type))}${isComplete(m) ? "" : ` \u00b7 n=${int(m.evaluated_count)}`}</span>`;
+      const inner = `<span class="ovt-label">${swatch(m)}${esc(m.short_name)}${isFull(m) ? "" : "*"}</span><span class="lbt-meta">${esc(providerOf(m))} \u00b7 ${esc(methodShort(m.type))}${isComplete(m) ? "" : ` \u00b7 n=${int(m.evaluated_count)}`}</span>`;
       const cells = rows.map((r, i) => {
         const v = r.get(m);
         if (v == null) return `<td class="lbt-v na${gs(r)}">\u2014</td>`;
@@ -309,7 +309,7 @@
     const starts = new Set(groups.map(([, ms]) => ms[0].key));
     const cls = (m, i) => (i > 0 && starts.has(m.key) ? " lbt-gs" : "");
     const head = `<thead><tr class="lbt-groups"><th class="lbt-first"></th>${groups.map(([g, ms, k], i) => `<th colspan="${ms.length}" class="lbt-group${gs(i)}"${tipAttr(SECTION_TIP[k])}>${esc(g)}</th>`).join("")}</tr>` +
-      `<tr><th class="lbt-first">Top ranked gene</th>${order.map((m, i) => `<th class="lbt-model${cls(m, i)}"${tipAttr(fullName(m))}><span class="lbt-label">${swatch(m)}${esc(nameIn(m, order))}</span><br><span class="lbt-meta">N = ${int(data(m).non_top1)}</span></th>`).join("")}</tr></thead>`;
+      `<tr><th class="lbt-first">Top ranked gene</th>${order.map((m, i) => `<th class="lbt-model${cls(m, i)}"${tipAttr(fullName(m))}><span class="lbt-label">${swatch(m)}${esc(m.short_name)}</span><br><span class="lbt-meta">N = ${int(data(m).non_top1)}</span></th>`).join("")}</tr></thead>`;
     const draw = (compact) => {
       const body = types.map(([t, label]) => `<tr><td class="lbt-first cg-label"><span class="cg-code">${esc(label)}</span></td>${order.map((m, i) => {
         const n = data(m).counts[t] || 0, v = share(m, t);

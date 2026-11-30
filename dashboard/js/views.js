@@ -196,44 +196,6 @@
     if (wrap.scrollWidth > wrap.clientWidth + 1) draw(true);
   }
 
-  // ---------- variants CSV ----------
-  // Every benchmark variant with the expert classification and each model's call.
-  const CSV_COLUMN = { id: "variant_id", variation: "variant", ground_truth: "expert_classification" };
-  const csvCell = (v) => { const t = v == null ? "" : String(v); return /[",\r\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
-
-  function downloadVariantsCsv() {
-    const t = D.variant_table;
-    if (!t || !t.rows || !t.rows.length) { toast("This build has no variant table; rebuild with python scripts/update_dashboard.py."); return; }
-    const ms = D.models.filter((m) => t.calls[m.key]);
-    const head = [...t.columns.map((c) => CSV_COLUMN[c] || c), ...ms.map(fullName)];
-    const lines = [head.map(csvCell).join(",")];
-    t.rows.forEach((r, i) => {
-      const calls = ms.map((m) => t.labels[t.calls[m.key][i]] || "");
-      lines.push([...r, ...calls].map(csvCell).join(","));
-    });
-    download(new Blob([lines.join("\r\n") + "\r\n"], { type: "text/csv" }), `raredxbench-variants-${t.rows.length}.csv`);
-    toast(`Downloaded ${int(t.rows.length)} variants with calls from ${ms.length} models.`);
-  }
-
-  // ---------- ranking cases CSV ----------
-  // Every 311 challenge case with causal gene and model ranks.
-  function downloadCasesCsv() {
-    const t = D.ranking_data?.cases_table;
-    if (!t || !t.rows || !t.rows.length) { toast("Ranking cases data is not available in this build."); return; }
-    const rkModels = (D.ranking_data.models || []).filter((m) => t.ranks && t.ranks[m.key]);
-    const head = [...t.columns, ...rkModels.map((m) => m.name)];
-    const lines = [head.map(csvCell).join(",")];
-    t.rows.forEach((r, i) => {
-      const modelRanks = rkModels.map((m) => {
-        const val = t.ranks[m.key] ? t.ranks[m.key][i] : null;
-        return val == null ? "" : val;
-      });
-      lines.push([...r, ...modelRanks].map(csvCell).join(","));
-    });
-    download(new Blob([lines.join("\r\n") + "\r\n"], { type: "text/csv" }), `raredxbench-ranking-cases-${t.rows.length}.csv`);
-    toast(`Downloaded ${int(t.rows.length)} ranking cases with ranks from ${rkModels.length} models.`);
-  }
-
   // ---------- tabs & URL ----------
   const RENDER = {
     leaderboard: renderLeaderboard,

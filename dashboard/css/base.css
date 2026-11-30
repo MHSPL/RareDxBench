@@ -89,7 +89,7 @@ button, input, select { font: inherit; color: inherit; }
 .btn-primary:hover { background: color-mix(in srgb, var(--accent) 88%, #000); border-color: color-mix(in srgb, var(--accent) 88%, #000); }
 
 /* View bar: a white strip under the header. The views sit in a centred
-   segmented switch, lined up with the benchmark tabs above; downloads sit right. */
+   segmented switch, lined up with the benchmark tabs above. */
 .tab-bar { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 20; }
 .viewrow { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; column-gap: 24px; padding-top: 10px; padding-bottom: 10px; }
 .viewrow .tabs { grid-column: 2; grid-row: 1; }
@@ -117,7 +117,6 @@ body[data-tab="distractors"] .vt[data-for="distractors"] { display: flex; }
 .vt [id$="AllBtn"]::after { content: none; }
 .vt [id$="AllBtn"]:hover { color: var(--text); background: none; }
 .vt .seg button { padding-top: 4px; padding-bottom: 4px; }
-.bench-actions { grid-column: 3; grid-row: 1; justify-self: end; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .tabs {
   display: inline-flex; gap: 2px; padding: 3px; border-radius: 10px;
   background: var(--surface-2); border: 1px solid var(--border);
@@ -134,8 +133,6 @@ body[data-tab="distractors"] .vt[data-for="distractors"] { display: flex; }
   color: var(--text); font-weight: 600; background: var(--surface); border-color: var(--border-strong);
   box-shadow: 0 1px 2px rgba(19, 71, 52, 0.08);
 }
-.btn-icon { display: inline-flex; align-items: center; gap: 6px; }
-.btn-icon svg { flex-shrink: 0; }
 
 main.wrap { padding-top: 24px; padding-bottom: 48px; }
 .view { display: grid; gap: 20px; }
