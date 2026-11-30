@@ -49,7 +49,6 @@ TIERS_COL_MAP = {
     "aiva_opus": "opus_rank",
     "aiva_haiku": "haiku_rank",
     "baseline_lirical": "lirical_rank",
-    "baseline_clinprior": "clinprior_rank",
     "baseline_exomiser": "exomiser_rank",
 }
 
@@ -155,8 +154,6 @@ def compute_jsonl_metrics(jsonl_path: Path, patient_filter: set = None) -> dict:
                 rank = item["rank"]
             if rank is None and "lirical_rank" in item:
                 rank = item["lirical_rank"]
-            if rank is None and "clinprior_rank" in item:
-                rank = item["clinprior_rank"]
             if rank is None and "exomiser_rank" in item:
                 rank = item["exomiser_rank"]
             bc = item.get("broad_category")
@@ -197,11 +194,20 @@ def compute_distractor_breakdown(file_path: Path, answers: dict, inputs: dict, p
             item = json.loads(line)
             pid = item.get("patient_id") or item.get("id")
             predicted = item.get("predicted")
+            if not predicted:
+                # Automated tools store a scored list under <tool>_top_genes: [{"gene": ..., ...}]
+                for k, v in item.items():
+                    if k.endswith("_top_genes") and v:
+                        predicted = [g["gene"] for g in v[:1]]
+                        break
             if pid is None or int(pid) not in pids or not predicted:
                 continue
             pid = int(pid)
             scored += 1
-            if item.get("rank_of_true_gene") == 1 or pid not in answers:
+            rank = item.get("rank_of_true_gene")
+            if rank is None:
+                rank = next((item[k] for k in ("rank", "lirical_rank", "exomiser_rank") if item.get(k) is not None), None)
+            if rank == 1 or pid not in answers:
                 continue
             top = predicted[0]
             gene_id = symbol_to_gene_id(inputs.get(pid, {}).get("variants", [])).get(top, top)
@@ -332,7 +338,6 @@ def build_ranking_data(repo_root: Path) -> dict:
                             rank = item.get("rank_of_true_gene")
                             if rank is None and "rank" in item: rank = item["rank"]
                             if rank is None and "lirical_rank" in item: rank = item["lirical_rank"]
-                            if rank is None and "clinprior_rank" in item: rank = item["clinprior_rank"]
                             if rank is None and "exomiser_rank" in item: rank = item["exomiser_rank"]
                             if rank is not None:
                                 try:

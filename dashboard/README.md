@@ -43,14 +43,14 @@ leaderboard with overall performance and category breakdowns across five
 biological difficulty tiers (established gene-disease pairs, known gene with
 extended KG, known gene with new disease, novel gene with known disease, and
 novel gene with novel disease). Models are grouped into AIVA, Claude app (Claude Code Opus, Sonnet and Haiku 5.5),
-and Automated tools (LIRICAL, ClinPrior, Exomiser).
+and Automated tools (LIRICAL, Exomiser).
 
 Variant Ranking has two tabs: **Leaderboard** and **Why not top 1**. The
 second is a dot grid with gene types down the side and models across: in the cases where the causal gene is not
 ranked first, the distractor type (from `data/ranking/ranking_answers_311.jsonl`)
 of the gene that took first place. A top gene that is not one of the case's
-candidate genes is shown as "Not labelled". Models without a ranked gene list
-(LIRICAL, ClinPrior, Exomiser) are not shown.
+candidate genes is shown as "Not labelled". For LIRICAL and Exomiser the top gene is
+read from their scored gene list.
 
 Variant Classification has four tabs:
 

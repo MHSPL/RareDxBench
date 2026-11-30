@@ -11,7 +11,6 @@ aiva_sonnet	Sonnet 5.5	Anthropic	AIVA agent	results/ranking/Results_Claude_Sonne
 aiva_opus	Opus 5.5	Anthropic	AIVA agent	results/ranking/Results_Claude_Opus_5_5/opus_ranking_predictions.jsonl	jsonl	#991B1B	#F87171	active	aiva
 aiva_gemini_pro	Gemini 3 Pro	Google	AIVA agent	results/ranking/Results_Gemini_3_Pro/gemini_pro_ranking_predictions.jsonl	jsonl	#93C5FD	#DBEAFE	removed	aiva
 aiva_haiku	Haiku 5.5	Anthropic	AIVA agent	results/ranking/Results_Claude_Haiku_5_5/haiku_ranking_predictions.jsonl	jsonl	#F87171	#FCA5A5	active	aiva
-baseline_clinprior	ClinPrior	Rule-based	Network propagation	results/ranking/Results_ClinPrior/clinprior_rankings.jsonl	jsonl	#334155	#94A3B8	active	automated
 baseline_lirical	LIRICAL	Rule-based	Phenotype likelihood	results/ranking/Results_LIRICAL/lirical_rankings.jsonl	jsonl	#64748B	#E2E8F0	active	automated
 baseline_exomiser	Exomiser	Rule-based	Cross-species phenotype	results/ranking/Results_Exomiser/exomiser_rankings.jsonl	jsonl	#475569	#CBD5E1	active	automated
 claude_code_sonnet	Sonnet 5.5	Anthropic	Claude Code	results/ranking/Results_Claude_Code_Sonnet_5_5/claude_code_sonnet_311_predictions.jsonl	jsonl	#EF4444	#FDA4AF	active	agent
