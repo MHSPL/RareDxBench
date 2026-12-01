@@ -500,84 +500,6 @@
       }
     },
     {
-      "key": "aiva_gemini_flash",
-      "name": "Gemini 3.8 Flash",
-      "short_name": "Gemini 3.8 Flash",
-      "family": "Google",
-      "is_anthropic": false,
-      "type": "AIVA agent",
-      "color": "#60A5FA",
-      "color_dark": "#BFDBFE",
-      "description": "AIVA agent",
-      "section": "aiva",
-      "evaluated_count": 494,
-      "total_cohort": 494,
-      "coverage_pct": 100.0,
-      "exact_accuracy": 0.0,
-      "directional_accuracy": 28.34,
-      "macro_f1_5": 0.0,
-      "macro_f1_4": 0.0,
-      "macro_f1_3": 34.9,
-      "macro_f1_2": 34.9,
-      "critical_error_count": 0,
-      "critical_error_rate": 0.0,
-      "false_pathogenic_count": 0,
-      "false_benign_count": 0,
-      "avg_latency_sec": 154.1,
-      "per_class_5": {
-        "Pathogenic": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0,
-          "support": 220,
-          "tp": 0,
-          "fp": 10,
-          "fn": 220
-        },
-        "Likely Pathogenic": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0,
-          "support": 166,
-          "tp": 0,
-          "fp": 118,
-          "fn": 166
-        },
-        "Likely Benign": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0,
-          "support": 73,
-          "tp": 0,
-          "fp": 7,
-          "fn": 73
-        },
-        "Benign": {
-          "precision": 0.0,
-          "recall": 0.0,
-          "f1": 0,
-          "support": 35,
-          "tp": 0,
-          "fp": 5,
-          "fn": 35
-        }
-      },
-      "per_class_3": {
-        "pathogenic": {
-          "precision": 100.0,
-          "recall": 33.16,
-          "f1": 49.81,
-          "support": 386
-        },
-        "benign": {
-          "precision": 100.0,
-          "recall": 11.11,
-          "f1": 20.0,
-          "support": 108
-        }
-      }
-    },
-    {
       "key": "aiva_gemini_argon",
       "name": "Gemini 4 Argon",
       "short_name": "Gemini 4 Argon",
@@ -1647,72 +1569,6 @@
           112,
           2,
           272
-        ],
-        [
-          0,
-          12,
-          96
-        ]
-      ],
-      "labels_5": [
-        "Pathogenic",
-        "Likely Pathogenic",
-        "Likely Benign",
-        "Benign"
-      ],
-      "labels_3": [
-        "pathogenic",
-        "benign"
-      ],
-      "col_labels_5": [
-        "Pathogenic",
-        "Likely Pathogenic",
-        "Likely Benign",
-        "Benign",
-        "Uncertain Significance"
-      ],
-      "col_labels_3": [
-        "pathogenic",
-        "benign",
-        "vus"
-      ]
-    },
-    "aiva_gemini_flash": {
-      "matrix_5": [
-        [
-          0,
-          118,
-          0,
-          0,
-          102
-        ],
-        [
-          10,
-          0,
-          0,
-          0,
-          156
-        ],
-        [
-          0,
-          0,
-          0,
-          5,
-          68
-        ],
-        [
-          0,
-          0,
-          7,
-          0,
-          28
-        ]
-      ],
-      "matrix_3": [
-        [
-          128,
-          0,
-          258
         ],
         [
           0,
@@ -5176,500 +5032,6 @@
         "directional_accuracy": 0.0,
         "macro_f1": 0.0,
         "macro_f1_3": 0.0,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "RASopathies": {
-        "count": 10,
-        "exact_correct": 0,
-        "directional_correct": 2,
-        "matrix_5": [
-          [
-            0,
-            1,
-            0,
-            0,
-            4
-          ],
-          [
-            1,
-            0,
-            0,
-            0,
-            1
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            1
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            2
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 20.0,
-        "macro_f1": 0.0,
-        "macro_f1_3": 22.22,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Vascular Disorders": {
-        "count": 2,
-        "exact_correct": 0,
-        "directional_correct": 1,
-        "matrix_5": [
-          [
-            0,
-            1,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            1
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 50.0,
-        "macro_f1": 0.0,
-        "macro_f1_3": 50.0,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Epilepsy / Neurological": {
-        "count": 2,
-        "exact_correct": 0,
-        "directional_correct": 0,
-        "matrix_5": [
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            2
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 0.0,
-        "macro_f1": 0.0,
-        "macro_f1_3": 0.0,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      }
-    },
-    "aiva_gemini_flash": {
-      "Cancer Predisposition": {
-        "count": 77,
-        "exact_correct": 0,
-        "directional_correct": 22,
-        "matrix_5": [
-          [
-            0,
-            16,
-            0,
-            0,
-            4
-          ],
-          [
-            1,
-            0,
-            0,
-            0,
-            15
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            28
-          ],
-          [
-            0,
-            0,
-            5,
-            0,
-            8
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 28.57,
-        "macro_f1": 0.0,
-        "macro_f1_3": 42.95,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Metabolic Disorders": {
-        "count": 206,
-        "exact_correct": 0,
-        "directional_correct": 59,
-        "matrix_5": [
-          [
-            0,
-            55,
-            0,
-            0,
-            60
-          ],
-          [
-            3,
-            0,
-            0,
-            0,
-            76
-          ],
-          [
-            0,
-            0,
-            0,
-            1,
-            10
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            1
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 28.64,
-        "macro_f1": 0.0,
-        "macro_f1_3": 30.7,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Cardiovascular Disorders": {
-        "count": 25,
-        "exact_correct": 0,
-        "directional_correct": 10,
-        "matrix_5": [
-          [
-            0,
-            9,
-            0,
-            0,
-            4
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            8
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            2
-          ],
-          [
-            0,
-            0,
-            1,
-            0,
-            1
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 40.0,
-        "macro_f1": 0.0,
-        "macro_f1_3": 50.0,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Hematologic Disorders": {
-        "count": 65,
-        "exact_correct": 0,
-        "directional_correct": 23,
-        "matrix_5": [
-          [
-            0,
-            21,
-            0,
-            0,
-            12
-          ],
-          [
-            1,
-            0,
-            0,
-            0,
-            25
-          ],
-          [
-            0,
-            0,
-            0,
-            1,
-            5
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 35.38,
-        "macro_f1": 0.0,
-        "macro_f1_3": 41.45,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Immunodeficiency Disorders": {
-        "count": 10,
-        "exact_correct": 0,
-        "directional_correct": 3,
-        "matrix_5": [
-          [
-            0,
-            3,
-            0,
-            0,
-            1
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            6
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 30.0,
-        "macro_f1": 0.0,
-        "macro_f1_3": 46.15,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Neurodevelopmental Disorders": {
-        "count": 41,
-        "exact_correct": 0,
-        "directional_correct": 4,
-        "matrix_5": [
-          [
-            0,
-            1,
-            0,
-            0,
-            3
-          ],
-          [
-            1,
-            0,
-            0,
-            0,
-            6
-          ],
-          [
-            0,
-            0,
-            0,
-            1,
-            12
-          ],
-          [
-            0,
-            0,
-            1,
-            0,
-            16
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 9.76,
-        "macro_f1": 0.0,
-        "macro_f1_3": 21.63,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Neuromuscular Disorders": {
-        "count": 30,
-        "exact_correct": 0,
-        "directional_correct": 8,
-        "matrix_5": [
-          [
-            0,
-            6,
-            0,
-            0,
-            4
-          ],
-          [
-            1,
-            0,
-            0,
-            0,
-            10
-          ],
-          [
-            0,
-            0,
-            0,
-            1,
-            8
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 26.67,
-        "macro_f1": 0.0,
-        "macro_f1_3": 35.0,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Ophthalmologic Disorders": {
-        "count": 15,
-        "exact_correct": 0,
-        "directional_correct": 5,
-        "matrix_5": [
-          [
-            0,
-            4,
-            0,
-            0,
-            8
-          ],
-          [
-            1,
-            0,
-            0,
-            0,
-            2
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 33.33,
-        "macro_f1": 0.0,
-        "macro_f1_3": 50.0,
-        "plp_f1": 0.0,
-        "blb_f1": 0.0
-      },
-      "Hearing Disorders": {
-        "count": 11,
-        "exact_correct": 0,
-        "directional_correct": 3,
-        "matrix_5": [
-          [
-            0,
-            1,
-            0,
-            0,
-            2
-          ],
-          [
-            1,
-            0,
-            0,
-            0,
-            5
-          ],
-          [
-            0,
-            0,
-            0,
-            1,
-            1
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ]
-        ],
-        "exact_accuracy": 0.0,
-        "directional_accuracy": 27.27,
-        "macro_f1": 0.0,
-        "macro_f1_3": 51.52,
         "plp_f1": 0.0,
         "blb_f1": 0.0
       },
@@ -10419,35 +9781,6 @@
       "PS4": 0,
       "PVS1": 125
     },
-    "aiva_gemini_flash": {
-      "BA1": 5,
-      "BP1": 6,
-      "BP2": 2,
-      "BP3": 3,
-      "BP4": 26,
-      "BP5": 2,
-      "BP7": 5,
-      "BS1": 22,
-      "BS2": 3,
-      "BS3": 4,
-      "BS4": 0,
-      "PM1": 61,
-      "PM2": 384,
-      "PM3": 21,
-      "PM4": 21,
-      "PM5": 17,
-      "PM6": 2,
-      "PP1": 12,
-      "PP2": 75,
-      "PP3": 210,
-      "PP4": 21,
-      "PP5": 0,
-      "PS1": 1,
-      "PS2": 1,
-      "PS3": 21,
-      "PS4": 19,
-      "PVS1": 127
-    },
     "aiva_gemini_argon": {
       "BA1": 6,
       "BP1": 6,
@@ -10827,12 +10160,6 @@
           ]
         }
       ]
-    },
-    "aiva_gemini_flash": {
-      "false_pathogenic_count": 0,
-      "false_benign_count": 0,
-      "top_false_pathogenic": [],
-      "top_false_benign": []
     },
     "aiva_gemini_argon": {
       "false_pathogenic_count": 0,
@@ -11352,7 +10679,6 @@
         "confidence": "low"
       }
     ],
-    "aiva_gemini_flash": [],
     "aiva_gemini_argon": [],
     "aiva_gemini_hydrogen": [
       {
@@ -12059,11 +11385,6 @@
         "dir_pct": 81.2,
         "overlap": 494
       },
-      "aiva_gemini_flash": {
-        "exact_pct": 89.3,
-        "dir_pct": 89.3,
-        "overlap": 494
-      },
       "aiva_gemini_argon": {
         "exact_pct": 62.3,
         "dir_pct": 67.2,
@@ -12139,11 +11460,6 @@
       "claude_code_haiku": {
         "exact_pct": 82.2,
         "dir_pct": 82.2,
-        "overlap": 494
-      },
-      "aiva_gemini_flash": {
-        "exact_pct": 89.9,
-        "dir_pct": 89.9,
         "overlap": 494
       },
       "aiva_gemini_argon": {
@@ -12223,11 +11539,6 @@
         "dir_pct": 79.1,
         "overlap": 494
       },
-      "aiva_gemini_flash": {
-        "exact_pct": 80.4,
-        "dir_pct": 81.4,
-        "overlap": 494
-      },
       "aiva_gemini_argon": {
         "exact_pct": 52.6,
         "dir_pct": 55.9,
@@ -12303,11 +11614,6 @@
       "claude_code_haiku": {
         "exact_pct": 90.5,
         "dir_pct": 90.5,
-        "overlap": 494
-      },
-      "aiva_gemini_flash": {
-        "exact_pct": 77.5,
-        "dir_pct": 77.5,
         "overlap": 494
       },
       "aiva_gemini_argon": {
@@ -12387,11 +11693,6 @@
         "dir_pct": 93.5,
         "overlap": 494
       },
-      "aiva_gemini_flash": {
-        "exact_pct": 79.8,
-        "dir_pct": 79.8,
-        "overlap": 494
-      },
       "aiva_gemini_argon": {
         "exact_pct": 53.4,
         "dir_pct": 58.9,
@@ -12469,11 +11770,6 @@
         "dir_pct": 100.0,
         "overlap": 494
       },
-      "aiva_gemini_flash": {
-        "exact_pct": 78.3,
-        "dir_pct": 78.5,
-        "overlap": 494
-      },
       "aiva_gemini_argon": {
         "exact_pct": 52.2,
         "dir_pct": 58.5,
@@ -12520,88 +11816,6 @@
         "overlap": 494
       }
     },
-    "aiva_gemini_flash": {
-      "aiva_opus_rerun": {
-        "exact_pct": 89.3,
-        "dir_pct": 89.3,
-        "overlap": 494
-      },
-      "aiva_sonnet_rerun": {
-        "exact_pct": 89.9,
-        "dir_pct": 89.9,
-        "overlap": 494
-      },
-      "aiva_haiku_rerun": {
-        "exact_pct": 80.4,
-        "dir_pct": 81.4,
-        "overlap": 494
-      },
-      "claude_code_opus": {
-        "exact_pct": 77.5,
-        "dir_pct": 77.5,
-        "overlap": 494
-      },
-      "claude_code_sonnet": {
-        "exact_pct": 79.8,
-        "dir_pct": 79.8,
-        "overlap": 494
-      },
-      "claude_code_haiku": {
-        "exact_pct": 78.3,
-        "dir_pct": 78.5,
-        "overlap": 494
-      },
-      "aiva_gemini_flash": {
-        "exact_pct": 100.0,
-        "dir_pct": 100.0,
-        "overlap": 494
-      },
-      "aiva_gemini_argon": {
-        "exact_pct": 62.6,
-        "dir_pct": 70.6,
-        "overlap": 494
-      },
-      "aiva_gemini_hydrogen": {
-        "exact_pct": 76.7,
-        "dir_pct": 80.6,
-        "overlap": 494
-      },
-      "aiva_gemini_neon": {
-        "exact_pct": 65.2,
-        "dir_pct": 71.1,
-        "overlap": 494
-      },
-      "aiva_gpt_sol": {
-        "exact_pct": 83.6,
-        "dir_pct": 83.6,
-        "overlap": 494
-      },
-      "aiva_gpt_6_2_sol": {
-        "exact_pct": 78.5,
-        "dir_pct": 80.0,
-        "overlap": 494
-      },
-      "aiva_gpt_astra": {
-        "exact_pct": 83.4,
-        "dir_pct": 83.4,
-        "overlap": 494
-      },
-      "aiva_gpt_6_2_astra": {
-        "exact_pct": 86.6,
-        "dir_pct": 87.0,
-        "overlap": 494
-      },
-      "baseline_bias": {
-        "exact_pct": 46.6,
-        "dir_pct": 46.6,
-        "overlap": 494
-      },
-      "baseline_intervar": {
-        "exact_pct": 66.4,
-        "dir_pct": 66.4,
-        "overlap": 494
-      }
-    },
     "aiva_gemini_argon": {
       "aiva_opus_rerun": {
         "exact_pct": 62.3,
@@ -12631,11 +11845,6 @@
       "claude_code_haiku": {
         "exact_pct": 52.2,
         "dir_pct": 58.5,
-        "overlap": 494
-      },
-      "aiva_gemini_flash": {
-        "exact_pct": 62.6,
-        "dir_pct": 70.6,
         "overlap": 494
       },
       "aiva_gemini_argon": {
@@ -12715,11 +11924,6 @@
         "dir_pct": 66.8,
         "overlap": 494
       },
-      "aiva_gemini_flash": {
-        "exact_pct": 76.7,
-        "dir_pct": 80.6,
-        "overlap": 494
-      },
       "aiva_gemini_argon": {
         "exact_pct": 64.8,
         "dir_pct": 72.9,
@@ -12795,11 +11999,6 @@
       "claude_code_haiku": {
         "exact_pct": 53.8,
         "dir_pct": 56.3,
-        "overlap": 494
-      },
-      "aiva_gemini_flash": {
-        "exact_pct": 65.2,
-        "dir_pct": 71.1,
         "overlap": 494
       },
       "aiva_gemini_argon": {
@@ -12879,11 +12078,6 @@
         "dir_pct": 78.9,
         "overlap": 494
       },
-      "aiva_gemini_flash": {
-        "exact_pct": 83.6,
-        "dir_pct": 83.6,
-        "overlap": 494
-      },
       "aiva_gemini_argon": {
         "exact_pct": 56.5,
         "dir_pct": 58.9,
@@ -12959,11 +12153,6 @@
       "claude_code_haiku": {
         "exact_pct": 72.5,
         "dir_pct": 73.5,
-        "overlap": 494
-      },
-      "aiva_gemini_flash": {
-        "exact_pct": 78.5,
-        "dir_pct": 80.0,
         "overlap": 494
       },
       "aiva_gemini_argon": {
@@ -13043,11 +12232,6 @@
         "dir_pct": 78.1,
         "overlap": 494
       },
-      "aiva_gemini_flash": {
-        "exact_pct": 83.4,
-        "dir_pct": 83.4,
-        "overlap": 494
-      },
       "aiva_gemini_argon": {
         "exact_pct": 56.3,
         "dir_pct": 58.5,
@@ -13123,11 +12307,6 @@
       "claude_code_haiku": {
         "exact_pct": 79.8,
         "dir_pct": 80.2,
-        "overlap": 494
-      },
-      "aiva_gemini_flash": {
-        "exact_pct": 86.6,
-        "dir_pct": 87.0,
         "overlap": 494
       },
       "aiva_gemini_argon": {
@@ -13207,11 +12386,6 @@
         "dir_pct": 36.6,
         "overlap": 494
       },
-      "aiva_gemini_flash": {
-        "exact_pct": 46.6,
-        "dir_pct": 46.6,
-        "overlap": 494
-      },
       "aiva_gemini_argon": {
         "exact_pct": 33.6,
         "dir_pct": 51.8,
@@ -13287,11 +12461,6 @@
       "claude_code_haiku": {
         "exact_pct": 68.8,
         "dir_pct": 68.8,
-        "overlap": 494
-      },
-      "aiva_gemini_flash": {
-        "exact_pct": 66.4,
-        "dir_pct": 66.4,
         "overlap": 494
       },
       "aiva_gemini_argon": {
@@ -19298,7 +18467,6 @@
       "claude_code_opus": "11414441414441444214411141444442442244444444424444444442444444444444444111144444444444444244114411411444444444411144141111111414444444444444444444444444441444444411144444411444141414411144141144444444441441441411441444414414104144144444444444444144411141444411144411114441144244441044444422444444224444444244444424444444444444441114444444141114111140444441414111114144111444144144111144444444444144144414141114444444444444414444444444444444244414111141444411114444442444444444444441444441444444",
       "claude_code_sonnet": "11414441414441444244411141444412442244444444424444444142424444444444444111144444444444444244114411414444444444411144141111111414444444444444444444444444444444444411144444444444444444444414141144444444441441441414441444414414104144144444444444444144411141444411144411114141144244441044444424444444424444444444444444444444444444441114444444141114111140444441414111114144111444144144111144444444444144144444141114444444444444414444444444444444444414111141414411114444442444444444444441444444444444",
       "claude_code_haiku": "11414441444441444244411141444442442244444444444444444142444444444444444111144444444444444244444444114444411444411144141111111411142444444444444444444441444444444444441144444444444444444444141144444444421441421114444444414414404144144444444444444144411141444411144411114141144444441044444424444444424444444444444444442444444444441114444444141114111140444441414111114144111444144144111144444444444144144444141114444444444444444444444444444444244444111141414411114444442444444444444441444441444444",
-      "aiva_gemini_flash": "11414441114441444214411141414412442441444441444414444142444444444444444111144444444444144444114411411444344140111144141111111414144444444444414444444444444444144414441144444441444414444144141144444444441441431114444444114411444111140444444414444144411111444411134411114141144444444044444444444444444444444444444444144444444440444444444444444444444440444444444444444444444414144444111144444441411440414114414444444442444444014444444443444414444410111141114411111444402344442444410444414444114444",
       "aiva_gemini_argon": "11411441144440441212100041414412042430444110444444111412444444444444400111014444144041041444114011411444304111010114141011110404044114144044400424214044000440011104140140400444440004100144041140144444440141431110144410410011414011141414141404141111411111441111134411114141104411114140244434243444444444444404444440144120244111144444411401444414400440414140441040041411404411411401111114441420400041414114400404444442142444114144414444444402441414111141014111111444412322223122201440444410101014",
       "aiva_gemini_hydrogen": "11411411114441441214100040404402042231424441444444141412444444444444401111144444444124044444114411111444314110111144041111111414142111441444414044444441414144444444441444414144441444444141141141444444441441441114444444114411444441141441444244421144411141444411134411114441114444444404244434444244444444444444444444114420244441414444414414444441444440444444444444444444444100414441111441201410401444414104414444444442144444114014444444444414441204111141044411111444412322222022200444444414141144",
       "aiva_gemini_neon": "11411411114441421214400040414102042330424441444442111413232444444442201111144444144144014444114111-114443441410111441411111101141121111444400114422414414401441444444411444111411414144401441411114444144414414-1114140444111014144011111411424244121144111141414411134411114141111344444400243433444342434244444202424430114424244111114444111414414444444414444440444444441444444111414414111141441430401041414111444444444443144444104044444424444404441241111101041111110444112322224024401444414414001114",
@@ -19372,114 +18540,6 @@
       ]
     },
     "models": [
-      {
-        "key": "aiva_gemini_flash",
-        "name": "Gemini 3.8 Flash",
-        "short_name": "Gemini 3.8 Flash",
-        "family": "Google",
-        "provider": "Google",
-        "type": "AIVA agent",
-        "section": "aiva",
-        "total_cohort": 311,
-        "evaluated_count": 311,
-        "is_full": true,
-        "color": "#60A5FA",
-        "color_dark": "#BFDBFE",
-        "top1_pct": 95.82,
-        "top3_pct": 99.04,
-        "top5_pct": 99.04,
-        "top10_pct": 99.68,
-        "top20_pct": 100.0,
-        "mrr": 0.9753,
-        "median_rank": 1.0,
-        "per_category": {
-          "known_gene_disease": {
-            "n": 54,
-            "top1": 52,
-            "top1_pct": 96.3,
-            "top3": 54,
-            "top3_pct": 100.0,
-            "top5": 54,
-            "top5_pct": 100.0,
-            "top10": 54,
-            "top10_pct": 100.0,
-            "top20": 54,
-            "top20_pct": 100.0,
-            "mrr": 0.9815,
-            "gene_absent": 0,
-            "gene_absent_pct": 0.0,
-            "median_rank": 1.0
-          },
-          "known_gene_known_disease": {
-            "n": 74,
-            "top1": 70,
-            "top1_pct": 94.59,
-            "top3": 71,
-            "top3_pct": 95.95,
-            "top5": 71,
-            "top5_pct": 95.95,
-            "top10": 73,
-            "top10_pct": 98.65,
-            "top20": 74,
-            "top20_pct": 100.0,
-            "mrr": 0.9572,
-            "gene_absent": 0,
-            "gene_absent_pct": 0.0,
-            "median_rank": 1.0
-          },
-          "known_gene_new_disease": {
-            "n": 41,
-            "top1": 41,
-            "top1_pct": 100.0,
-            "top3": 41,
-            "top3_pct": 100.0,
-            "top5": 41,
-            "top5_pct": 100.0,
-            "top10": 41,
-            "top10_pct": 100.0,
-            "top20": 41,
-            "top20_pct": 100.0,
-            "mrr": 1.0,
-            "gene_absent": 0,
-            "gene_absent_pct": 0.0,
-            "median_rank": 1.0
-          },
-          "new_gene_known_disease": {
-            "n": 74,
-            "top1": 74,
-            "top1_pct": 100.0,
-            "top3": 74,
-            "top3_pct": 100.0,
-            "top5": 74,
-            "top5_pct": 100.0,
-            "top10": 74,
-            "top10_pct": 100.0,
-            "top20": 74,
-            "top20_pct": 100.0,
-            "mrr": 1.0,
-            "gene_absent": 0,
-            "gene_absent_pct": 0.0,
-            "median_rank": 1.0
-          },
-          "new_gene_new_disease": {
-            "n": 68,
-            "top1": 61,
-            "top1_pct": 89.71,
-            "top3": 68,
-            "top3_pct": 100.0,
-            "top5": 68,
-            "top5_pct": 100.0,
-            "top10": 68,
-            "top10_pct": 100.0,
-            "top20": 68,
-            "top20_pct": 100.0,
-            "mrr": 0.9485,
-            "gene_absent": 0,
-            "gene_absent_pct": 0.0,
-            "median_rank": 1.0
-          }
-        }
-      },
       {
         "key": "aiva_gemini_neon",
         "name": "Gemini 4 Neon",
@@ -21102,93 +20162,6 @@
       }
     ],
     "categories_data": {
-      "aiva_gemini_flash": {
-        "known_gene_disease": {
-          "n": 54,
-          "top1": 52,
-          "top1_pct": 96.3,
-          "top3": 54,
-          "top3_pct": 100.0,
-          "top5": 54,
-          "top5_pct": 100.0,
-          "top10": 54,
-          "top10_pct": 100.0,
-          "top20": 54,
-          "top20_pct": 100.0,
-          "mrr": 0.9815,
-          "gene_absent": 0,
-          "gene_absent_pct": 0.0,
-          "median_rank": 1.0
-        },
-        "known_gene_known_disease": {
-          "n": 74,
-          "top1": 70,
-          "top1_pct": 94.59,
-          "top3": 71,
-          "top3_pct": 95.95,
-          "top5": 71,
-          "top5_pct": 95.95,
-          "top10": 73,
-          "top10_pct": 98.65,
-          "top20": 74,
-          "top20_pct": 100.0,
-          "mrr": 0.9572,
-          "gene_absent": 0,
-          "gene_absent_pct": 0.0,
-          "median_rank": 1.0
-        },
-        "known_gene_new_disease": {
-          "n": 41,
-          "top1": 41,
-          "top1_pct": 100.0,
-          "top3": 41,
-          "top3_pct": 100.0,
-          "top5": 41,
-          "top5_pct": 100.0,
-          "top10": 41,
-          "top10_pct": 100.0,
-          "top20": 41,
-          "top20_pct": 100.0,
-          "mrr": 1.0,
-          "gene_absent": 0,
-          "gene_absent_pct": 0.0,
-          "median_rank": 1.0
-        },
-        "new_gene_known_disease": {
-          "n": 74,
-          "top1": 74,
-          "top1_pct": 100.0,
-          "top3": 74,
-          "top3_pct": 100.0,
-          "top5": 74,
-          "top5_pct": 100.0,
-          "top10": 74,
-          "top10_pct": 100.0,
-          "top20": 74,
-          "top20_pct": 100.0,
-          "mrr": 1.0,
-          "gene_absent": 0,
-          "gene_absent_pct": 0.0,
-          "median_rank": 1.0
-        },
-        "new_gene_new_disease": {
-          "n": 68,
-          "top1": 61,
-          "top1_pct": 89.71,
-          "top3": 68,
-          "top3_pct": 100.0,
-          "top5": 68,
-          "top5_pct": 100.0,
-          "top10": 68,
-          "top10_pct": 100.0,
-          "top20": 68,
-          "top20_pct": 100.0,
-          "mrr": 0.9485,
-          "gene_absent": 0,
-          "gene_absent_pct": 0.0,
-          "median_rank": 1.0
-        }
-      },
       "aiva_gemini_argon": {
         "known_gene_disease": {
           "n": 54,
@@ -25307,319 +24280,6 @@
         ]
       ],
       "ranks": {
-        "aiva_gemini_flash": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          7,
-          1,
-          1,
-          1,
-          1,
-          8,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          16,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          2,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1
-        ],
         "aiva_gemini_neon": [
           1,
           1,
@@ -30318,16 +28978,6 @@
       }
     },
     "distractor_data": {
-      "aiva_gemini_flash": {
-        "cases": 311,
-        "non_top1": 13,
-        "counts": {
-          "unlabelled": 9,
-          "pathogenic_pheno_irrel": 2,
-          "universal_distractor": 1,
-          "phenotype_distractor": 1
-        }
-      },
       "aiva_gemini_argon": {
         "cases": 311,
         "non_top1": 24,
