@@ -70,11 +70,11 @@ Variant Classification has four tabs:
 
    | column | example |
    |---|---|
-   | key | `aiva_gpt_sol` |
-   | name | `GPT-6.1 Sol` (the model name only; the section shows how it was run) |
+   | key | `aiva_gemini_neon` |
+   | name | `Gemini 4 Neon` (the model name only; the section shows how it was run) |
    | provider | `Anthropic`, `OpenAI`, `Google`, `Rule-based` or `Other` |
    | method | `AIVA agent` |
-   | path | `results/classification/Results_GPT_Sol_Analysis/sol_full.jsonl` |
+   | path | `results/classification/Results_Gemini_4_Neon_Analysis/neon_full.jsonl` |
    | format | `jsonl`, `json_array`, or `auto` (by extension) |
    | color | optional; empty takes the next unused colour of the model palette |
    | color_dark | optional dark-theme colour; empty takes the palette's pair for `color` |
@@ -99,20 +99,23 @@ The dashboard scores every model on `data/classification/erepo_bias_intervar_mer
 BIAS-2015 and InterVar predictions. They are the variants of the full 8,387
 cohort that none of 8 reference classifiers called with the exact expert
 5-class label (AIVA Opus, Sonnet, Gemini 3.8 Flash and GPT-6.1 Sol; Claude
-Code Opus and Sonnet; BIAS-2015; InterVar), so the set is made of variants
+Code Opus and Sonnet; BIAS-2015; InterVar). Gemini 3.8 Flash and GPT-6.1 Sol
+have since been removed from the dashboard, so the set is made of variants
 that are hard to classify. Small models (Haiku) and Gemini 3 Pro are not
 references. It is fixed: models added later run on these same variants. The dashboard
 scores 494 of the 497, because the 3 whose expert classification is Uncertain
 Significance are left out.
 
-The selection is reproducible with `python3 scripts/select_hard_variants.py`.
-It trims the extended set (2,894 variants that at most 3 of 11 classifiers got
+The selection was made once with `python3 scripts/select_hard_variants.py`, which
+is kept as a record of the method. Re-running it needs the Gemini 3.8 Flash and
+GPT-6.1 Sol results, which are no longer in this repository, so it exits with a
+message naming the missing models. It trims the extended set (2,894 variants that at most 3 of 11 classifiers got
 right, the 8 plus Haiku in both versions and Gemini 3 Pro, kept in
 `data/classification/*_extended.jsonl`) and rewrites the benchmark files. The
 scores of models already run on the extended set are computed on the 497
 variants only, because results are matched to the answers by `id`.
-Because the 8 reference classifiers define the set, each of them scores
-exactly 0% exact accuracy on it by construction. Only models that were not
+Because the 8 reference classifiers define the set, each of them (the six still
+on the dashboard included) scores exactly 0% exact accuracy on it by construction. Only models that were not
 among the 8 (for example Haiku, Gemini 4 Argon and Hydrogen) can be compared
 here, and not against the 8.
 

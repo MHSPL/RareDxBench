@@ -11,6 +11,12 @@ files that the dashboard and scripts use as the benchmark.
 The reference classifiers are fixed (REFERENCE_MODELS) and read from
 dashboard/models.tsv, so models added later never change the selection.
 
+Historical: the benchmark was built once with the 8 classifiers below. Two of
+them, aiva_gemini_flash (Gemini 3.8 Flash) and aiva_gpt_sol (GPT-6.1 Sol), have
+since been removed from dashboard/models.tsv with their results. Re-running needs
+those restored; without them the script exits and names the missing models.
+Do not drop them from REFERENCE_MODELS, which would select a different set.
+
 Usage:
     python3 scripts/select_hard_variants.py              # none of the 8 correct
     python3 scripts/select_hard_variants.py --max-correct 1
