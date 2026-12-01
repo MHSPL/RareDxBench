@@ -2,9 +2,7 @@
 aiva_gemini_argon	Gemini 4 Argon	Google	AIVA agent	results/ranking/Results_Gemini_4_Argon/argon_311_predictions.jsonl	jsonl	#2563EB	#3B82F6	active	aiva
 aiva_gemini_hydrogen	Gemini 4 Hydrogen	Google	AIVA agent	results/ranking/Results_Gemini_4_Hydrogen/hydrogen_311_predictions.jsonl	jsonl	#3B82F6	#93C5FD	active	aiva
 aiva_gemini_neon	Gemini 4 Neon	Google	AIVA agent	results/ranking/Results_Gemini_4_Neon/neon_311_predictions.jsonl	jsonl	#1D4ED8	#60A5FA	active	aiva
-aiva_gpt_astra	GPT-6 Astra	OpenAI	AIVA agent	results/ranking/Results_GPT_6_Astra/astra_311_predictions.jsonl	jsonl	#10B981	#6EE7B7	active	aiva
 aiva_gpt_6_2_astra	GPT-6.2 Astra	OpenAI	AIVA agent	results/ranking/Results_GPT_6_2_Astra/astra62_311_predictions.jsonl	jsonl	#047857	#34D399	active	aiva
-aiva_gpt_sol	GPT-6.1 Sol	OpenAI	AIVA agent	results/ranking/Results_GPT_6_1_Sol/sol_ranking_predictions.jsonl	jsonl	#34D399	#A7F3D0	active	aiva
 aiva_gpt_6_2_sol	GPT-6.2 Sol	OpenAI	AIVA agent	results/ranking/Results_GPT_6_2_Sol/sol62_311_predictions.jsonl	jsonl	#059669	#10B981	active	aiva
 aiva_sonnet	Sonnet 5.5	Anthropic	AIVA agent	results/ranking/Results_Claude_Sonnet_5_5/sonnet_ranking_predictions.jsonl	jsonl	#DC2626	#EF4444	active	aiva
 aiva_opus	Opus 5.5	Anthropic	AIVA agent	results/ranking/Results_Claude_Opus_5_5/opus_ranking_predictions.jsonl	jsonl	#991B1B	#F87171	active	aiva

@@ -7,7 +7,6 @@ cases (cases solved by 0, 1, or 2 LLMs + 19 unresolved cases) from RareDxBench:
 
   1. Gemini 4 Hydrogen (google/gemini-4-hydrogen)
   2. Gemini 4 Argon    (google/gemini-4-argon)
-  3. GPT-6 Astra       (openai/gpt-6-astra)
 
 Features:
   - Runs one model after the other in a single chained queue
@@ -66,11 +65,6 @@ MODEL_TARGETS = [
         "label": "Gemini 4 Argon",
         "model": "google/gemini-4-argon",
         "output": REPO_ROOT / "results" / "ranking" / "Results_Gemini_4_Argon" / "argon_311_predictions.jsonl",
-    },
-    {
-        "label": "GPT-6 Astra",
-        "model": "openai/gpt-6-astra",
-        "output": REPO_ROOT / "results" / "ranking" / "Results_GPT_6_Astra" / "astra_311_predictions.jsonl",
     },
 ]
 

@@ -5,7 +5,7 @@ Shared overnight runner: classifies the frozen benchmark
 API, appending one JSON line per attempt to the model's results file.
 
 Model-specific entry points (scripts/run_argon_overnight.py,
-scripts/run_astra_overnight.py) only set the model name and output file.
+scripts/run_neon_overnight.py) only set the model name and output file.
 
 Rules:
 1. Stop the whole run only on billing exhaustion (HTTP 402 or a structured

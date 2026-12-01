@@ -6,7 +6,6 @@ Completes the remaining patients across all 1,396 simulated cases for:
   1. Claude Haiku 5.5  (retries any empty rows in haiku_ranking_predictions.jsonl)
   2. Claude Sonnet 5.5 (seeds from sonnet_500_predictions.jsonl, runs remaining 896)
   3. Claude Opus 5.5   (seeds from opus_500_predictions.jsonl, runs remaining 896)
-  4. GPT-6.1 Sol       (seeds from sol_500_predictions.jsonl, runs remaining 896)
 
 Runs one model after the other with bounded concurrency, exponential backoff on
 429/5xx, strict fatal billing detection (HTTP 402/quota), immediate streaming
@@ -61,12 +60,6 @@ MODEL_TARGETS = [
         "model": "anthropic/claude-opus-5-5",
         "seed_500": REPO_ROOT / "results" / "ranking" / "Results_Claude_Opus_5_5" / "opus_500_predictions.jsonl",
         "output": REPO_ROOT / "results" / "ranking" / "Results_Claude_Opus_5_5" / "opus_ranking_predictions.jsonl",
-    },
-    {
-        "label": "GPT-6.1 Sol",
-        "model": "openai/gpt-6.1-sol",
-        "seed_500": REPO_ROOT / "results" / "ranking" / "Results_GPT_6_1_Sol" / "sol_500_predictions.jsonl",
-        "output": REPO_ROOT / "results" / "ranking" / "Results_GPT_6_1_Sol" / "sol_ranking_predictions.jsonl",
     },
 ]
 

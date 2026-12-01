@@ -44,7 +44,6 @@ DISTRACTOR_TYPES = [
 ]
 
 TIERS_COL_MAP = {
-    "aiva_gpt_sol": "sol_rank",
     "aiva_sonnet": "sonnet_rank",
     "aiva_opus": "opus_rank",
     "aiva_haiku": "haiku_rank",

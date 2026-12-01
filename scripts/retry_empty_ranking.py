@@ -10,7 +10,6 @@ Models processed sequentially:
   1. Claude Haiku 5.5  (results/ranking/Results_Claude_Haiku_5_5/haiku_500_predictions.jsonl)
   2. Claude Sonnet 5.5 (results/ranking/Results_Claude_Sonnet_5_5/sonnet_500_predictions.jsonl)
   3. Claude Opus 5.5   (results/ranking/Results_Claude_Opus_5_5/opus_500_predictions.jsonl)
-  4. GPT-6.1 Sol       (results/ranking/Results_GPT_6_1_Sol/sol_500_predictions.jsonl)
 
 Usage:
   python scripts/retry_empty_ranking.py --detach
@@ -62,12 +61,6 @@ MODEL_TARGETS = [
         "label": "Claude Opus 5.5",
         "model": "anthropic/claude-opus-5-5",
         "output": REPO_ROOT / "results" / "ranking" / "Results_Claude_Opus_5_5" / "opus_500_predictions.jsonl",
-        "extra_sync": None,
-    },
-    {
-        "label": "GPT-6.1 Sol",
-        "model": "openai/gpt-6.1-sol",
-        "output": REPO_ROOT / "results" / "ranking" / "Results_GPT_6_1_Sol" / "sol_500_predictions.jsonl",
         "extra_sync": None,
     },
 ]
